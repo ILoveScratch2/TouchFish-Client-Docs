@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunktouchfish_astra_docs=globalThis.webpackChunktouchfish_astra_docs||[]).push([[472],{5513(s){s.exports=JSON.parse('{"title":"Recent posts","items":[{"title":"Hello from TouchFish Client!","permalink":"/blog/hello-from-tfc","unlisted":false,"date":"2026-02-10T00:00:00.000Z"}]}')}}]);

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://touchfishclient.ilovescratch.us.ci/blog</id>
+    <title>TouchFish Client Blog</title>
+    <updated>2026-02-10T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://touchfishclient.ilovescratch.us.ci/blog"/>
+    <subtitle>TouchFish Client Blog</subtitle>
+    <icon>https://touchfishclient.ilovescratch.us.ci/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Hello from TouchFish Client!]]></title>
+        <id>https://touchfishclient.ilovescratch.us.ci/blog/hello-from-tfc</id>
+        <link href="https://touchfishclient.ilovescratch.us.ci/blog/hello-from-tfc"/>
+        <updated>2026-02-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[欢迎来到 TouchFish Client 的第一篇文章！]]></summary>
+        <content type="html"><![CDATA[<p>欢迎来到 TouchFish Client 的第一篇文章！</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="关于-touchfish-client">关于 TouchFish Client<a href="https://touchfishclient.ilovescratch.us.ci/blog/hello-from-tfc#%E5%85%B3%E4%BA%8E-touchfish-client" class="hash-link" aria-label="关于 TouchFish Client的直接链接" title="关于 TouchFish Client的直接链接" translate="no">​</a></h2>
+<p>TouchFish Client 是一个跨平台的聊天客户端，旨在为 TouchFish 聊天协议提供现代化的用户体验。它支持 Windows、macOS、Linux、Android 和 iOS 平台，采用 Material Design 设计语言，提供深色和浅色主题切换功能。</p>
+<p>作为一个开源项目，TouchFish Client 致力于为用户提供一个安全、可靠且易于使用的聊天工具。我们采用 GNU AGPL-3.0 许可证，欢迎社区成员参与贡献和改进。</p>]]></content>
+        <author>
+            <name>ILoveScratch2</name>
+            <uri>https://ilovescratch2.us.ci</uri>
+        </author>
+        <category label="TouchFish" term="TouchFish"/>
+        <category label="TouchFish Client" term="TouchFish Client"/>
+        <category label="介绍" term="介绍"/>
+    </entry>
+</feed>

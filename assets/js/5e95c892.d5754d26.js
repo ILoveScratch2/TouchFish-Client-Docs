@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunktouchfish_astra_docs=globalThis.webpackChunktouchfish_astra_docs||[]).push([[647],{7121(s,a,e){e.r(a),e.d(a,{default:()=>i});e(6540);var r=e(4164),c=e(7559),h=e(5500),t=e(2831),u=e(1656),o=e(4848);function i(s){return(0,o.jsx)(h.e3,{className:(0,r.A)(c.G.wrapper.docsPages),children:(0,o.jsx)(u.A,{children:(0,t.v)(s.route.routes)})})}}}]);
