@@ -1,0 +1,167 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* 微调为稍浅但仍为深蓝色的渐变 */
+  background: linear-gradient(135deg, #12233a 0%, #1e3a4a 50%, #2a4d5a 100%);
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+    min-height: 70vh;
+  }
+}
+
+/* Logo 容器动画 */
+.logoContainer {
+  animation: fadeInDown 1s ease-out;
+  margin-bottom: 2rem;
+}
+
+/* Logo 样式 */
+.logo {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  animation: float 3s ease-in-out infinite, pulse 2s ease-in-out infinite;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 15px 40px rgba(0, 0, 0, 0.4));
+}
+
+@media screen and (max-width: 996px) {
+  .logo {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* 标题动画 */
+.title {
+  animation: fadeInUp 1s ease-out 0.2s both;
+  font-size: 4rem !important;
+  font-weight: 800 !important;
+  margin-bottom: 1.5rem !important;
+  background: linear-gradient(135deg, #00d4ff 0%, #00f2fe 50%, #ffc371 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@media screen and (max-width: 996px) {
+  .title {
+    font-size: 2.5rem !important;
+  }
+}
+
+/* 副标题动画 */
+.subtitle {
+  animation: fadeInUp 1s ease-out 0.4s both;
+  font-size: 1.8rem;
+  min-height: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 996px) {
+  .subtitle {
+    font-size: 1.2rem;
+  }
+}
+
+/* 打字机效果 */
+.typewriter {
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+}
+
+.cursor {
+  display: inline-block;
+  animation: blink 1s step-end infinite;
+  margin-left: 2px;
+  font-weight: 100;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+/* 按钮容器动画 */
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  animation: fadeInUp 1s ease-out 0.6s both;
+  flex-wrap: wrap;
+}
+
+.buttons a {
+  transition: all 0.3s ease;
+}
+
+.buttons a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 关键帧动画 */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}

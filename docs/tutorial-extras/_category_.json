@@ -1,0 +1,8 @@
+{
+  "label": "高级指南",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "深入了解 TouchFish Client 的高级功能和定制选项。"
+  }
+}

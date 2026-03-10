@@ -1,0 +1,20 @@
+touchfish:
+  label: TouchFish
+  permalink: /touchfish
+  description: 有关 TouchFish （非 TouchFish Client 客户端）的文章
+
+touchfish-community:
+  label: TouchFish Community
+  permalink: /touchfish-community
+  description: 有关 TouchFish 整个社区的文章
+
+touchfish-client:
+  label: TouchFish Client
+  permalink: /touchfish-client
+  description: 有关 TouchFish Client 客户端的文章
+
+introduction:
+  label: 介绍
+  permalink: /introduction
+  description: 介绍文章
+

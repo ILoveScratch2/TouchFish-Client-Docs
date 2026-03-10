@@ -1,0 +1,10 @@
+/node_modules
+/build
+.docusaurus
+.cache-loader
+.DS_Store
+npm-debug.log*
+pnpm-debug.log*
+Thumbs.db
+.vscode/
+.idea/

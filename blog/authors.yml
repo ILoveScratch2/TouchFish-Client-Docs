@@ -1,0 +1,27 @@
+ILS:
+  name: ILoveScratch2
+  title: TouchFish-Client 和 TouchFish-Astra 的主要开发者
+  url: https://ilovescratch2.us.ci
+  image_url: https://github.com/ILoveScratch2.png
+  page: true
+  socials:
+    github: ILoveScratch2
+
+johnchiao:
+  name: John Chiao
+  title: TouchFish Client 的早期贡献者
+  url: https://johnch.pages.dev/
+  image_url: https://github.com/JohnChiao75.png
+  page: true
+  socials:
+    github: JohnChiao75
+
+
+xsfx:
+  name: 细数繁星
+  title: TouchFish 作者
+  url: https://www.luogu.com.cn/user/824363
+  image_url: https://cdn.luogu.com.cn/upload/usericon/824363.png
+  page: true
+  socials:
+    github: 2044-space-elevator
