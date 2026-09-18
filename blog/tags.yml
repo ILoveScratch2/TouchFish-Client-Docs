@@ -18,3 +18,7 @@ introduction:
   permalink: /introduction
   description: 介绍文章
 
+new-feature:
+  label: 新功能
+  permalink: /new-feature
+  description: 有关 TouchFish Client 新功能的文章
